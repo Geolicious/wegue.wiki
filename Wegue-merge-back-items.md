@@ -26,9 +26,11 @@ https://github.com/meggsimum/wegue/issues/98 - this issue was basically solved
 ## Application structure
 This was more or less applied in NPLH project:
 
-* keep Wegue `src/components` as-is
+* keep Wegue `src` and `src/components` as-is
 * all modifications and config, static files (e.g. icons) under `app/`
 * main app structure files "shadowed" under `app/`-dir: `WguApp, WguAppTemplate, AppHeader, AppFooter`
+* new and enhanced Components under `app/components`-dir: e.g. `LayerList`
+* needed Webpack build config changes!
 
 ## CLI for starter/template app
 ## Support for Side Panels
