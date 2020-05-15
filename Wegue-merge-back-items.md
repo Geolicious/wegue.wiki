@@ -19,3 +19,35 @@ Items:
 ## CLI for starter/template app
 ## Support for Side Panels
 
+Up to now `type: win`, but also need side panel/drawer support ("Google Maps Style"), 
+as used for Routing now.
+
+# 2. Components
+
+The following components were new or enhanced.
+
+New 
+## i18N Language Switch
+## Permalink and Share Button
+## Print PDF (client-side)
+## Download GPX
+## (HERE) Routing?
+## Dynamic Layer list/loading
+## User Location on Map
+
+Enhanced
+## Feature Info Window
+## LayerList
+## Header Content Support
+## Enhanced (SVG) Icon Styling support, dynamic construct of Pin Markers
+
+Plus
+## Webfont support
+## tooltips Toolbar and Menu
+
+# 3. Bug fixes
+
+Several bug-fixes were made, though many in the NPLH (private) app repo.
+
+1. theming: appeared very hard to go from `dark` to `non dark` Vuetify theme
+1. Layerlist scroll bars at overflow
