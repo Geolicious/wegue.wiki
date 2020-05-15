@@ -1,5 +1,6 @@
 This page describes briefly the items developed within the Geolicious project that are
-candidates for merging/integrating back into the meggsimum/wegue repo.
+candidates for merging/integrating back into the meggsimum/wegue repo. Plus ideas for Architecture and Workflows based
+on those used in the NPLH Project.
 
 They are divided as follows:
 
@@ -11,11 +12,24 @@ They are divided as follows:
 Basically: how are developers going to use Wegue, what is needed in terms of
 structuring code, config and more.
 
-Items:
-
 ## Overall workflow
+What is starting point for an app-developer:
+
+* Fork/Clone Wegue Project ?
+* Wegue as Git Submodule ?
+* `npm install wegue` ?
+
+And from there: ..
 ## Config file location
+https://github.com/meggsimum/wegue/issues/98 - this issue was basically solved
+
 ## Application structure
+This was more or less applied in NPLH project:
+
+* keep Wegue `src/components` as-is
+* all modifications and config, static files (e.g. icons) under `app/`
+* main app structure files "shadowed" under `app/`-dir: `WguApp, WguAppTemplate, AppHeader, AppFooter`
+
 ## CLI for starter/template app
 ## Support for Side Panels
 
